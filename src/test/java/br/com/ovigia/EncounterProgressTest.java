@@ -111,6 +111,19 @@ public final class EncounterProgressTest {
         check(huntVoice.next() == 1 && huntVoice.next() == 2, "Following hunts alternate to second and third audio");
         check(huntVoice.next() == 0, "Fourth hunt returns to first audio");
         check(new HuntVoiceSequence().next() == 0 && huntVoice.next() == 1, "Players have independent cycles");
-        System.out.println("51 verificações de lógica concluídas.");
+        var structures = new CursedStructureIndex();
+        check(structures.nearest(0, 64, 0) == null, "Empty structure index returns null");
+        check(structures.add(100, 80, 100, "casa_invertida"), "First structure position is accepted");
+        check(!structures.add(100, 80, 100, "ruina_nether"), "Duplicate structure positions are ignored");
+        check(structures.size() == 1, "Duplicate does not increase size");
+        structures.add(20, 64, 20, "torre_impossivel");
+        var closest = structures.nearest(0, 64, 0);
+        check(closest != null && closest.variant().equals("torre_impossivel"), "Nearest structure returns closest entry");
+        check(structures.nearest(0, 64, 0, 5).size() == 2, "Nearest list returns all available up to limit");
+        check(closest.isInsideOrVeryNear(20, 64, 20) && closest.isInsideOrVeryNear(25, 70, 24),
+            "Inside or very near structure triggers proximity");
+        check(!closest.isInsideOrVeryNear(35, 64, 20) && !closest.isInsideOrVeryNear(20, 100, 20),
+            "Far from structure does not trigger proximity");
+        System.out.println("58 verificações de lógica concluídas.");
     }
 }

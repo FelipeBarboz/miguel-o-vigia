@@ -31,6 +31,14 @@
       }
     ]
   },
+  "hill_sonic_exe": {
+    "sounds": [
+      {
+        "name": "ovigia:hill_sonic_exe",
+        "stream": true
+      }
+    ]
+  },
   "grito_fugi": {
     "sounds": [
       {
