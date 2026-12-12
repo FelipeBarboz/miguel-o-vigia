@@ -7,7 +7,9 @@ git switch (Seu nome exatamente como ta na branch)
 # Fluxo de commit
 
 git add .
+
 git commit -m "(nome do seu commit)"
+
 git push origin (Seu Nome exatamente como ta na branch)
 
 # MIGUEL.EXE
