@@ -1,3 +1,15 @@
+# Clone do repo
+
+git clone https://github.com/FelipeBarboz/miguel-o-vigia.git
+
+git switch (Seu nome exatamente como ta na branch)
+
+# Fluxo de commit
+
+git add .
+git commit -m "(nome do seu commit)"
+git push origin (Seu Nome exatamente como ta na branch)
+
 # MIGUEL.EXE
 
 Mod de terror para **Minecraft Java 1.21.1**, **Fabric** e **Java 21**. A imagem PNG enviada pelo usuário é exibida como uma figura plana vertical de 2,7 blocos de altura, sempre voltada para a câmera, mantendo proporção e transparência. Ela observa seus caminhos, aparece ao longe e desaparece quando você a encara. Depois de três avisos, ela inicia uma caçada real.
