@@ -1,0 +1,23 @@
+{
+  "entity.ovigia.vigia": "MIGUEL.EXE",
+  "message.ovigia.arrival": "MIGUEL ESTA AQUI",
+  "item.ovigia.pedaco_de_merda": "Pedaço de Merda",
+  "block.ovigia.bloco_de_merda": "Bloco de Merda",
+  "item.ovigia.microfone": "Microfone",
+  "item.ovigia.disco_sp": "SP(Pais solteiros)",
+  "jukebox_song.ovigia.sp_pais_solteiros": "Lupe de Lupe - SP(Pais solteiros)",
+  "message.ovigia.music_stopped": "A música parou. A tensão aumentou MUITO! (+200)",
+  "hud.ovigia.sanity": "Sanidade: %s/100",
+  "item.ovigia.barra_de_miguel": "Barra de Miguel",
+  "item.ovigia.capacete_de_miguel": "Capacete de Miguel",
+  "item.ovigia.peitoral_de_miguel": "Peitoral de Miguel",
+  "item.ovigia.calcas_de_miguel": "Calças de Miguel",
+  "item.ovigia.botas_de_miguel": "Botas de Miguel",
+  "block.ovigia.bloco_de_miguel": "Bloco de Miguel",
+  "block.ovigia.minerio_de_miguel": "Minério de Miguel",
+  "block.ovigia.minerio_de_miguel_de_ardosia": "Minério de Miguel de Ardósia",
+  "subtitles.ovigia.eu_so_quero_viver": "Miguel: Eu só quero viver",
+  "subtitles.ovigia.cacada_1": "Miguel: Eu vou cagar na sua cara",
+  "subtitles.ovigia.cacada_2": "Miguel: Eu vou cagar na cara",
+  "subtitles.ovigia.cacada_3": "Miguel: Eu vou te matar, mano"
+}

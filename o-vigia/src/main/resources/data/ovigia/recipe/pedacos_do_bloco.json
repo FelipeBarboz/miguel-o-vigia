@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ovigia:bloco_de_merda"
+    }
+  ],
+  "result": {
+    "id": "ovigia:pedaco_de_merda",
+    "count": 9
+  }
+}

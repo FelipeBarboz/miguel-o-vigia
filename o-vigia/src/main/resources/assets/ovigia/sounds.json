@@ -1,0 +1,75 @@
+{
+  "sp_pais_solteiros": {
+    "sounds": [
+      {
+        "name": "ovigia:sp_pais_solteiros",
+        "stream": true
+      }
+    ]
+  },
+  "miguel_distorcido": {
+    "sounds": [
+      {
+        "name": "ovigia:miguel_distorcido",
+        "stream": true
+      }
+    ]
+  },
+  "sanidade_zero": {
+    "sounds": [
+      {
+        "name": "ovigia:sanidade_zero",
+        "stream": true
+      }
+    ]
+  },
+  "grito_fugi": {
+    "sounds": [
+      {
+        "name": "ovigia:grito_fugi",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "eu_so_quero_viver": {
+    "subtitle": "subtitles.ovigia.eu_so_quero_viver",
+    "sounds": [
+      {
+        "name": "ovigia:eu_so_quero_viver",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "cacada_1": {
+    "subtitle": "subtitles.ovigia.cacada_1",
+    "sounds": [
+      {
+        "name": "ovigia:cacada_1",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "cacada_2": {
+    "subtitle": "subtitles.ovigia.cacada_2",
+    "sounds": [
+      {
+        "name": "ovigia:cacada_2",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "cacada_3": {
+    "subtitle": "subtitles.ovigia.cacada_3",
+    "sounds": [
+      {
+        "name": "ovigia:cacada_3",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "targets": [
+    "sanity_swap"
+  ],
+  "passes": [
+    {
+      "name": "ovigia_sanity",
+      "intarget": "minecraft:main",
+      "outtarget": "sanity_swap"
+    },
+    {
+      "name": "blit",
+      "intarget": "sanity_swap",
+      "outtarget": "minecraft:main"
+    }
+  ]
+}

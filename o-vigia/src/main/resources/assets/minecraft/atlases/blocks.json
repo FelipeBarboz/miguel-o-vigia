@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "ovigia:entity/miguel",
+      "sprite": "ovigia:entity/miguel"
+    }
+  ]
+}

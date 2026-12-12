@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "M M",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "ovigia:barra_de_miguel"
+    }
+  },
+  "result": {
+    "id": "ovigia:peitoral_de_miguel",
+    "count": 1
+  }
+}

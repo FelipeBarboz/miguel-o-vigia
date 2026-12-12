@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "PPP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "ovigia:pedaco_de_merda"
+    }
+  },
+  "result": {
+    "id": "ovigia:bloco_de_merda",
+    "count": 1
+  }
+}

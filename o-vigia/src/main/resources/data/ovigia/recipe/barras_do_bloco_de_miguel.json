@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ovigia:bloco_de_miguel"
+    }
+  ],
+  "result": {
+    "id": "ovigia:barra_de_miguel",
+    "count": 9
+  }
+}
