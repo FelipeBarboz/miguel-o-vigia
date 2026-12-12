@@ -20,6 +20,7 @@ public final class OVigiaClient implements ClientModInitializer {
         MiguelArmorRenderer.initialize();
         RealmVisuals.initialize();
         HorrorVisuals.initialize();
+        ChaseMusic.initialize();
         SanityVisuals.initialize();
         RealmAtmosphere.initialize();
         StainOverlay.initialize();

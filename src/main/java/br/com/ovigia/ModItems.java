@@ -21,6 +21,8 @@ public final class ModItems {
         Identifier.of("ovigia", "miguel_distorcido"), net.minecraft.sound.SoundEvent.of(Identifier.of("ovigia", "miguel_distorcido")));
     public static final net.minecraft.sound.SoundEvent ZERO_SANITY = Registry.register(Registries.SOUND_EVENT,
         Identifier.of("ovigia", "sanidade_zero"), net.minecraft.sound.SoundEvent.of(Identifier.of("ovigia", "sanidade_zero")));
+    public static final net.minecraft.sound.SoundEvent CHASE_MUSIC = Registry.register(Registries.SOUND_EVENT,
+        Identifier.of("ovigia", "perseguicao_trio"), net.minecraft.sound.SoundEvent.of(Identifier.of("ovigia", "perseguicao_trio")));
     public static final net.minecraft.sound.SoundEvent SCREAM = Registry.register(Registries.SOUND_EVENT,
         Identifier.of("ovigia", "grito_fugi"), net.minecraft.sound.SoundEvent.of(Identifier.of("ovigia", "grito_fugi")));
     public static final net.minecraft.sound.SoundEvent LOW_HEALTH_VOICE = Registry.register(Registries.SOUND_EVENT,

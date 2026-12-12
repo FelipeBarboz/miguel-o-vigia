@@ -23,6 +23,14 @@
       }
     ]
   },
+  "perseguicao_trio": {
+    "sounds": [
+      {
+        "name": "ovigia:perseguicao_trio",
+        "stream": true
+      }
+    ]
+  },
   "grito_fugi": {
     "sounds": [
       {

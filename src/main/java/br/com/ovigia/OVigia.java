@@ -24,6 +24,7 @@ public final class OVigia implements ModInitializer {
         net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry.playS2C().register(StainPayload.ID, StainPayload.CODEC);
         net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry.playS2C().register(SanityPayload.ID, SanityPayload.CODEC);
         net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry.playS2C().register(HorrorPayload.ID, HorrorPayload.CODEC);
+        net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry.playS2C().register(ChaseMusicPayload.ID, ChaseMusicPayload.CODEC);
         ModItems.initialize();
         MiguelEquipment.initialize();
         if (Boolean.getBoolean("ovigia.validateEquipmentData")) EquipmentDataValidation.validate();

@@ -25,6 +25,7 @@ public final class WatcherEntity extends HostileEntity {
     private int remaining = 100;
     private int watchedTicks;
     private net.minecraft.util.math.BlockPos musicPos;
+    private boolean chaseMusicStarted;
 
     public WatcherEntity(EntityType<? extends HostileEntity> type, World world) {
         super(type, world);
@@ -68,6 +69,7 @@ public final class WatcherEntity extends HostileEntity {
     public boolean listensTo(net.minecraft.util.math.BlockPos pos) { return pos.equals(musicPos); }
     public void listen(net.minecraft.util.math.BlockPos pos) {
         if (!pos.equals(musicPos)) getNavigation().stop();
+        stopChaseMusic();
         musicPos = pos.toImmutable();
         apparition = true;
         setTarget(null);
@@ -127,6 +129,10 @@ public final class WatcherEntity extends HostileEntity {
                 if (watchedTicks >= 8 || squaredDistanceTo(player) < 36) { vanish(); return; }
             } else {
                 setTarget(player);
+                if (!chaseMusicStarted && canSee(player)) {
+                    chaseMusicStarted = true;
+                    sendChaseMusic(player, true);
+                }
                 boolean zero = SanityManager.value(player) == 0;
                 getAttributeInstance(EntityAttributes.GENERIC_MOVEMENT_SPEED).setBaseValue(EncounterProgress.aggressiveSpeedAt(powerLevel, zero));
                 getAttributeInstance(EntityAttributes.GENERIC_ATTACK_DAMAGE).setBaseValue(EncounterProgress.aggressiveDamageAt(powerLevel, zero));
@@ -135,10 +141,28 @@ public final class WatcherEntity extends HostileEntity {
         super.tick();
     }
     public void vanish() {
+        stopChaseMusic();
         if (getWorld() instanceof ServerWorld world && !isRemoved()) {
             world.spawnParticles(ParticleTypes.SMOKE, getX(), getY() + 1.2, getZ(), 16, 0.25, 0.7, 0.25, 0.01);
         }
         discard();
+    }
+    @Override public void onRemoved() {
+        super.onRemoved();
+        stopChaseMusic();
+    }
+    private void stopChaseMusic() {
+        if (!chaseMusicStarted) return;
+        chaseMusicStarted = false;
+        if (victim != null && getWorld() instanceof ServerWorld world) {
+            var player = world.getServer().getPlayerManager().getPlayer(victim);
+            if (player != null) sendChaseMusic(player, false);
+        }
+    }
+    private static void sendChaseMusic(ServerPlayerEntity player, boolean playing) {
+        if (net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking.canSend(player, ChaseMusicPayload.ID)) {
+            net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking.send(player, new ChaseMusicPayload(playing));
+        }
     }
     @Override public boolean tryAttack(net.minecraft.entity.Entity target) {
         if (apparition || musicPos != null || (getWorld() instanceof ServerWorld world
